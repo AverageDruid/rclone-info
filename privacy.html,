@@ -1,0 +1,10 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Privacy Policy – Personal Drive Downloader</title>
+<h1>Privacy policy</h1>
+<p>This personal app uses read-only Google Drive access to list and download
+files from a selected shared folder. It uses file names, modification times,
+and file contents to keep a local copy on my Windows PC.</p>
+<p>Downloaded files are stored on my PC until I delete them. The app does
+not sell Google user data or send the downloaded files to other services.
+I can revoke its access in my Google Account permissions.</p>
